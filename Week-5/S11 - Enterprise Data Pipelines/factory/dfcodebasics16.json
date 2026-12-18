@@ -1,0 +1,16 @@
+{
+	"name": "dfcodebasics16",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1cf5c473-fe58-452f-8bf7-427506eff610",
+		"tenantId": "91d2347c-7d98-4aba-a732-cd0d2f78525f"
+	}
+}
